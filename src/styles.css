@@ -1,2 +1,26 @@
+input[type="text"] {
+  border: solid 1px var(--primary-color, #1976d2); /* fallback if CSS var missing */
+  padding: 10px;
+  border-radius: 8px;
+  margin-right: 8px;
+  width: 250px;
+  display: inline-block;
+  color: #000;
+  background: #fff;
+}
+
+button.primary {
+  padding: 10px 20px;
+  border: solid 1px var(--primary-color, #1976d2);
+  background: var(--primary-color, #1976d2);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.primary:hover {
+  background: #145ca4; /* darker blue for hover */
+}
 /* You can add global styles to this file, and also import other style files */
 
