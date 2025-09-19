@@ -22,5 +22,9 @@ button.primary {
 button.primary:hover {
   background: #145ca4; /* darker blue for hover */
 }
+
+:root {
+  --primary-color: #1976d2;
+}
 /* You can add global styles to this file, and also import other style files */
 
