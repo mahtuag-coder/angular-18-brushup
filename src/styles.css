@@ -25,6 +25,7 @@ button.primary:hover {
 
 :root {
   --primary-color: #1976d2;
+  --accent-color: #64b5f6;
 }
 /* You can add global styles to this file, and also import other style files */
 
